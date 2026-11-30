@@ -1,0 +1,9 @@
+profiles:
+  esp32doit-devkit-v1:
+    fqbn: esp32:esp32:esp32doit-devkit-v1
+    platforms:
+      - platform: esp32:esp32 (3.3.12)
+    libraries:
+      - RFID_MFRC522v2 (2.0.6)
+
+default_profile: esp32doit-devkit-v1
